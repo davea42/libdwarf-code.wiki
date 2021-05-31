@@ -1,15 +1,18 @@
 Welcome to the libdwarf-code wiki!
 
-In the fairly near future we will be changing from
+Beginning 31 May 2021 we are changing from
 date versions (ISO dates: yyyymmdd) to semantic versioning
 and will go through some removal of obsolete stuff, meaning
 old API calls that are no longer needed will disappear
-(for 20+ years we avoided removing *anything* and only added
-API calls, leaving the older api calls in place to work as well
-as they could, though older api calls would not work well on the most recent
-DWARF versions).
+The version is now set to 0.1.0 in master.
+
+The latest release is 
+https://www.prevanders.net/dwarf.html#releases
+There is a permanent branch named 20210528-base
+which is a convenient place to look at the
+latest release source.  The tag for the latest
+branch (in master and 20210528-base) is 20210528
 
 https://www.prevanders.net/dwarf.html#future
-
 has some comments about all this.
  
