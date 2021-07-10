@@ -15,4 +15,8 @@ branch (in master and 20210528-base) is 20210528
 
 https://www.prevanders.net/dwarf.html#future
 has some comments about all this.
+
+In the past there were several implementations (binary trees, AVL Trees, and more)
+but that collection has been moved out of libdwarf and into the tsearch-code project here
+on github.
  
